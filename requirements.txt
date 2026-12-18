@@ -1,0 +1,7 @@
+anthropic>=2.20
+pandas>=2.2
+numpy
+matplotlib>=3.9
+pytest
+# само за локалния отворен модел (Colab с T4):
+# torch transformers>=5 accelerate
